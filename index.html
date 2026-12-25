@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Take A Pee</title>
+  <meta name="description" content="เกม FPS วิ่งฉี่ใส่เพื่อน เล่นในเบราว์เซอร์ได้เลย" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314171a'/%3E%3Cpath d='M16 5c5 7 8 10 8 14a8 8 0 0 1-16 0c0-4 3-7 8-14z' fill='%23ffd42a'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-COiT844A.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-bmxkUoZE.css">
+</head>
+<body class="menu">
+  <div id="loading"><h1>Take A Pee</h1><p role="status">กำลังโหลดเกม</p><progress max="1" value="0" aria-label="โหลดเกม"></progress></div>
+  <canvas id="view" aria-label="สนามเกม"></canvas>
+  <div id="tags" aria-hidden="true"></div>
+
+  <div id="hud">
+    <canvas id="map" aria-hidden="true"></canvas>
+    <ol id="scores"></ol>
+    <div id="timer" role="timer"></div>
+    <div id="feed" aria-live="polite"></div>
+    <div id="cross" aria-hidden="true"></div>
+    <div id="dir" aria-hidden="true"></div>
+    <div id="big" aria-hidden="true"></div>
+    <p id="hint"></p>
+    <div class="stat dry"><span>แห้ง</span><b></b><div class="track"><i></i></div></div>
+    <div class="stat tank"><span id="pee-name"></span><b></b><div class="track"><i></i></div></div>
+  </div>
+  <button id="mute" type="button" aria-pressed="false">เสียง: เปิด</button>
+
+  <main id="menu" class="panel">
+    <h1>Take<br />A Pee</h1>
+    <p class="lead">หาขวดน้ำในแมพ ดื่มให้เต็มถัง แล้วไล่ฉี่ใส่เพื่อนให้เปียกโชก</p>
+    <button id="play" class="go" type="button">เริ่มเล่น</button>
+    <button id="dress" class="second" type="button"><span>ห้องแต่งตัว</span><span class="coins"></span></button>
+    <dl>
+      <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>วิ่ง</dd></div>
+      <div><dt><kbd>Space</kbd></dt><dd>กระโดด</dd></div>
+      <div><dt>เมาส์</dt><dd>หันและเล็ง</dd></div>
+      <div><dt>คลิกค้าง</dt><dd>ฉี่ (วิ่งช้าลง)</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>พัก ปรับความไวเมาส์</dd></div>
+    </dl>
+    <p class="touch">รุ่นทดลองนี้ต้องใช้คีย์บอร์ดกับเมาส์</p>
+  </main>
+
+  <p id="w-hint">ลากเพื่อหมุนกล้อง เลื่อนล้อหรือใช้สองนิ้วเพื่อซูม ดับเบิลคลิกเพื่อรีเซ็ต</p>
+  <section id="wardrobe" class="panel" aria-labelledby="w-title">
+    <header><h2 id="w-title">ห้องแต่งตัว</h2><span class="coins"></span></header>
+    <label class="name">ชื่อในเกม <input id="w-name" maxlength="12" autocomplete="off" spellcheck="false" /></label>
+    <div id="w-tabs" role="tablist" aria-label="หมวดของแต่งตัว"></div>
+    <div id="w-items"></div>
+    <footer><p id="w-note" aria-live="polite"></p><button id="w-buy" class="go" type="button" hidden></button><button id="w-done" class="second" type="button">เสร็จแล้ว</button></footer>
+  </section>
+
+  <section id="pause" class="card" hidden aria-labelledby="pause-title">
+    <h2 id="pause-title">พักเกม</h2>
+    <label>ความไวเมาส์ <output id="sens-out"></output><input id="sens" type="range" min="0.2" max="3" step="0.1" /></label>
+    <div class="actions"><button id="resume" class="go" type="button">เล่นต่อ</button><button id="quit" class="second" type="button">ออกไปหน้าแรก</button></div>
+  </section>
+
+  <section id="result" class="card" hidden aria-labelledby="result-title">
+    <h2 id="result-title"></h2>
+    <p id="earned"></p>
+    <table><thead><tr><th>อันดับ</th><th>ชื่อ</th><th>แต้ม</th><th>เปียกโชก</th><th>ราด</th></tr></thead><tbody></tbody></table>
+    <div class="actions"><button id="again" class="go" type="button">เล่นอีกรอบ</button><button id="shop" class="second" type="button">ห้องแต่งตัว</button><button id="home" class="second" type="button">หน้าแรก</button></div>
+  </section>
+</body>
+</html>
