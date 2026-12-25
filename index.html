@@ -30,8 +30,8 @@
   <meta name="apple-mobile-web-app-title" content="Take A Pee" />
   <script>addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); window.installPrompt = e; dispatchEvent(new Event('installable')); });</script>
   <!-- /web -->
-  <script type="module" crossorigin src="./assets/index-CYROwgGS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CULjhjN9.css">
+  <script type="module" crossorigin src="./assets/index-XfRDOaPd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CEdjsSgj.css">
 </head>
 <body class="menu">
   <div id="loading"><img class="logo" src="./assets/logo-B_EVUQ-L.svg" alt="" width="1014" height="640" /><p role="status">กำลังโหลดเกม</p><progress max="1" value="0" aria-label="โหลดเกม"></progress></div>
@@ -86,6 +86,16 @@
       <p>Take A Pee คือเกมวิ่งฉี่ใส่เพื่อน มุมมองบุคคลที่หนึ่ง เล่นฟรีในเบราว์เซอร์ ทั้งบนมือถือแนวนอนและคอมพิวเตอร์ ไม่ต้องสมัครสมาชิก แข่งกับบอทในลานงานวัดลูกทุ่งไทย รอบละ 2 นาที ใครทำให้คนอื่นเปียกโชกได้มากที่สุดชนะ เลือกได้ทั้งโหมดเดี่ยว 1 ต่อ 5 และโหมดทีม 3 ต่อ 3</p>
       <p>เก็บเหรียญไปแต่งตัวด้วยชุดไทย เช่น ม่อฮ่อม กางเกงช้าง โจงกระเบน ผ้าขาวม้า และเลือกฉี่ได้ 6 แบบ ตอนนี้เล่นคนเดียวได้ ส่วนโหมดหลายคนกำลังทำ</p>
     </details>
+    <!-- stats: ตัวนับผู้เข้าชม Histats นับเฉพาะเกมที่อยู่บนเว็บจริง ตัดออกจากไฟล์เดียว -->
+    <div id="histats_counter"></div>
+    <script>
+      if (location.hostname === 'kimookpong.github.io') {
+        var _Hasync = _Hasync || [];
+        _Hasync.push(['Histats.start', '1,5070836,4,137,112,33,00011111'], ['Histats.fasi', '1'], ['Histats.track_hits', '']);
+        addEventListener('load', () => { const hs = document.createElement('script'); hs.async = true; hs.src = 'https://s10.histats.com/js15_as.js'; document.head.append(hs); });
+      }
+    </script>
+    <!-- /stats -->
   </main>
 
   <p id="w-hint">ลากเพื่อหมุนกล้อง เลื่อนล้อหรือใช้สองนิ้วเพื่อซูม ดับเบิลคลิกเพื่อรีเซ็ต</p>
