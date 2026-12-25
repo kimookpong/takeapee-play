@@ -1,0 +1,32 @@
+{
+  "name": "Take A Pee วิ่งฉี่ใส่เพื่อน",
+  "short_name": "Take A Pee",
+  "description": "เกมยิงมุมมองบุคคลที่หนึ่งสุดฮาในงานวัดลูกทุ่งไทย หาขวดน้ำ ดื่มให้เต็มถัง แล้ววิ่งฉี่ใส่บอท 4 ตัวให้เปียกโชก เล่นฟรีบนคอมพิวเตอร์ ไม่ต้องติดตั้ง",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#14171a",
+  "theme_color": "#14171a",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
