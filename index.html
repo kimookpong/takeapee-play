@@ -30,8 +30,8 @@
   <meta name="apple-mobile-web-app-title" content="Take A Pee" />
   <script>addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); window.installPrompt = e; dispatchEvent(new Event('installable')); });</script>
   <!-- /web -->
-  <script type="module" crossorigin src="./assets/index-XfRDOaPd.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CEdjsSgj.css">
+  <script type="module" crossorigin src="./assets/index-DjOsZsqE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CCxPWjzn.css">
 </head>
 <body class="menu">
   <div id="loading"><img class="logo" src="./assets/logo-B_EVUQ-L.svg" alt="" width="1014" height="640" /><p role="status">กำลังโหลดเกม</p><progress max="1" value="0" aria-label="โหลดเกม"></progress></div>
@@ -44,6 +44,8 @@
     <div id="timer" role="timer"><b id="us"></b><span id="clock"></span><b id="them"></b></div>
     <div id="feed" aria-live="polite"></div>
     <div id="cross" aria-hidden="true"></div>
+    <div id="charge" aria-hidden="true" hidden></div>
+    <ul id="perks"></ul>
     <div id="dir" aria-hidden="true"></div>
     <div id="big" aria-hidden="true"></div>
     <p id="hint"></p>
@@ -53,8 +55,8 @@
   <div id="pad" hidden>
     <div id="stick" aria-hidden="true"><b></b><i></i></div>
     <button id="t-jump" type="button" aria-label="กระโดด"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9h-5v5H9v-5H4zM5 19.500h14v2H5z" /></svg></button>
-    <button id="t-pee-l" class="t-pee" type="button" aria-label="ฉี่ มือซ้าย"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1c5 7 8 10 8 14a8 8 0 0 1-16 0c0-4 3-7 8-14z" /></svg></button>
-    <button id="t-pee" class="t-pee" type="button" aria-label="ฉี่"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1c5 7 8 10 8 14a8 8 0 0 1-16 0c0-4 3-7 8-14z" /></svg></button>
+    <button id="t-pee-l" class="t-pee" type="button" aria-label="ฉี่ มือซ้าย"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1c5 7 8 10 8 14a8 8 0 0 1-16 0c0-4 3-7 8-14z" /></svg><b></b></button>
+    <button id="t-pee" class="t-pee" type="button" aria-label="ฉี่"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1c5 7 8 10 8 14a8 8 0 0 1-16 0c0-4 3-7 8-14z" /></svg><b></b></button>
     <button id="t-pause" type="button" aria-label="พักเกม"></button>
   </div>
   <button id="mute" type="button" aria-pressed="false">เสียง: เปิด</button>
@@ -74,12 +76,14 @@
       <div><dt><kbd>Space</kbd></dt><dd>กระโดด</dd></div>
       <div><dt>เมาส์</dt><dd>หันและเล็ง</dd></div>
       <div><dt>คลิกค้าง</dt><dd>ฉี่ (วิ่งช้าลง)</dd></div>
+      <div><dt>หยุดฉี่</dt><dd>อั้นแรงดัน ปล่อยแล้วพุ่งแรงและผลักเพื่อน</dd></div>
       <div><dt><kbd>Esc</kbd></dt><dd>พัก ปรับความไวการหัน</dd></div>
     </dl>
     <dl class="thumbs">
       <div><dt>จอยซ้าย</dt><dd>เดิน ดันขึ้นสุดแล้วปล่อยเพื่อวิ่งเอง</dd></div>
       <div><dt>ฝั่งขวา</dt><dd>ลากเพื่อหันและเล็ง</dd></div>
       <div><dt>ปุ่มหยดน้ำ</dt><dd>กดค้างเพื่อฉี่ ลากเล็งต่อได้</dd></div>
+      <div><dt>หยุดฉี่</dt><dd>อั้นแรงดัน ปล่อยแล้วพุ่งแรงและผลักเพื่อน</dd></div>
     </dl>
     <details>
       <summary>เกี่ยวกับเกม</summary>
